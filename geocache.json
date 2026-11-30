@@ -804,5 +804,13 @@
   "godoy cruz 3236, palermo, ciudad autonoma de buenos aires, argentina": {
     "lat": -34.5730915,
     "lon": -58.4212396
+  },
+  "guayaquil 687, caballito, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6214302,
+    "lon": -58.4380862
+  },
+  "río de janeiro 860, caballito, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6054495,
+    "lon": -58.4312812
   }
 }
