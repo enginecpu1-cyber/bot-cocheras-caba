@@ -813,5 +813,9 @@
     "lat": -34.6054495,
     "lon": -58.4312812
   },
-  "av. cabildo 100, villa crespo, ciudad autonoma de buenos aires, argentina": null
+  "av. cabildo 100, villa crespo, ciudad autonoma de buenos aires, argentina": null,
+  "gurruchaga 551, villa crespo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5968099,
+    "lon": -58.4408592
+  }
 }
