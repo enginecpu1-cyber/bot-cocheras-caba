@@ -822,5 +822,9 @@
     "lat": -34.600156,
     "lon": -58.4452515
   },
-  "bulnes 700, villa crespo, ciudad autonoma de buenos aires, argentina": null
+  "bulnes 700, villa crespo, ciudad autonoma de buenos aires, argentina": null,
+  "av cordoba 5400, villa crespo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5890793,
+    "lon": -58.438133
+  }
 }
