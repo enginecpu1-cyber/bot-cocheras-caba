@@ -835,5 +835,17 @@
   "hidalgo 52, caballito, ciudad autonoma de buenos aires, argentina": {
     "lat": -34.6182517,
     "lon": -58.4381076
+  },
+  "bulnes 700, almagro, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.603581,
+    "lon": -58.418168
+  },
+  "pringles 1100, almagro, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5992887,
+    "lon": -58.4267305
+  },
+  "pringles 99, almagro, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6127608,
+    "lon": -58.4266732
   }
 }
