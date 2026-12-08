@@ -857,5 +857,25 @@
   "avenida dorrego 2765, villa crespo, ciudad autonoma de buenos aires, argentina": {
     "lat": -34.5968999,
     "lon": -58.4541495
+  },
+  "gurruchaga 2100, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5862946,
+    "lon": -58.4246842
+  },
+  "av. cabildo 100, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5743019,
+    "lon": -58.4370987
+  },
+  "mario bravo 867, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5978232,
+    "lon": -58.4159802
+  },
+  "gorriti 3665, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5954728,
+    "lon": -58.4160999
+  },
+  "jorge luis borges 2180, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5848436,
+    "lon": -58.4245977
   }
 }
