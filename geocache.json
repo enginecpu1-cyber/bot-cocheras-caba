@@ -877,5 +877,17 @@
   "jorge luis borges 2180, palermo, ciudad autonoma de buenos aires, argentina": {
     "lat": -34.5848436,
     "lon": -58.4245977
+  },
+  "rawson 357, almagro, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6078821,
+    "lon": -58.426127
+  },
+  "humahuaca 3700, almagro, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6024997,
+    "lon": -58.416395
+  },
+  "av. corrientes 4028, almagro, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6032455,
+    "lon": -58.4214715
   }
 }
