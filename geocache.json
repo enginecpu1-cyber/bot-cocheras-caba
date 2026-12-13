@@ -903,5 +903,13 @@
     "lon": -58.4430453
   },
   "av. rivadavia 4100, villa crespo, ciudad autonoma de buenos aires, argentina": null,
-  "maure 3500, villa crespo, ciudad autonoma de buenos aires, argentina": null
+  "maure 3500, villa crespo, ciudad autonoma de buenos aires, argentina": null,
+  "paysandú 500, caballito, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6174557,
+    "lon": -58.4494249
+  },
+  "méndez de andés 1375, caballito, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6173054,
+    "lon": -58.4535133
+  }
 }
