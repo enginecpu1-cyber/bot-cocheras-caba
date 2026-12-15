@@ -932,5 +932,9 @@
     "lat": -34.5843668,
     "lon": -58.4508052
   },
-  "charcas 4600, villa crespo, ciudad autonoma de buenos aires, argentina": null
+  "charcas 4600, villa crespo, ciudad autonoma de buenos aires, argentina": null,
+  "av. corrientes 6471, villa crespo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5992454,
+    "lon": -58.439462
+  }
 }
