@@ -940,5 +940,14 @@
   "senillosa 200, caballito, ciudad autonoma de buenos aires, argentina": {
     "lat": -34.6183678,
     "lon": -58.4298791
-  }
+  },
+  "aráoz 2400, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5867045,
+    "lon": -58.4166842
+  },
+  "gascón 1279, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.595602,
+    "lon": -58.4229791
+  },
+  "armenia 2365, palermo, ciudad autonoma de buenos aires, argentina": null
 }
