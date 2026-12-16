@@ -949,5 +949,13 @@
     "lat": -34.595602,
     "lon": -58.4229791
   },
-  "armenia 2365, palermo, ciudad autonoma de buenos aires, argentina": null
+  "armenia 2365, palermo, ciudad autonoma de buenos aires, argentina": null,
+  "av. corrientes 3553, almagro, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6036337,
+    "lon": -58.4152607
+  },
+  "av. díaz vélez 4223, almagro, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6085498,
+    "lon": -58.4265896
+  }
 }
