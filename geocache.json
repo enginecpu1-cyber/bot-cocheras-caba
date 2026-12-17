@@ -958,5 +958,9 @@
     "lat": -34.6085498,
     "lon": -58.4265896
   },
-  "sanchez de bustamante 1700, villa crespo, ciudad autonoma de buenos aires, argentina": null
+  "sanchez de bustamante 1700, villa crespo, ciudad autonoma de buenos aires, argentina": null,
+  "san josé de calasanz 218, caballito, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6218183,
+    "lon": -58.438079
+  }
 }
