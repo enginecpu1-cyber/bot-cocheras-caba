@@ -974,5 +974,10 @@
   "godoy cruz 2973, villa crespo, ciudad autonoma de buenos aires, argentina": {
     "lat": -34.5899768,
     "lon": -58.4376282
+  },
+  "calle presidente jose e. uriburu 1058, villa crespo, ciudad autonoma de buenos aires, argentina": null,
+  "humboldt 1500, villa crespo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5977803,
+    "lon": -58.4518385
   }
 }
