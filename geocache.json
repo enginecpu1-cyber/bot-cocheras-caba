@@ -987,5 +987,13 @@
   "c. dr. juan felipe aranguren 385, caballito, ciudad autonoma de buenos aires, argentina": {
     "lat": -34.6100039,
     "lon": -58.4317247
+  },
+  "av. córdoba 3815, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5976299,
+    "lon": -58.4204961
+  },
+  "sanchez de bustamante 1700, palermo, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.5828329,
+    "lon": -58.4018368
   }
 }
