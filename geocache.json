@@ -1009,5 +1009,9 @@
     "lat": -34.6013248,
     "lon": -58.4317284
   },
-  "carranza 2200, villa crespo, ciudad autonoma de buenos aires, argentina": null
+  "carranza 2200, villa crespo, ciudad autonoma de buenos aires, argentina": null,
+  "avellaneda 337, caballito, ciudad autonoma de buenos aires, argentina": {
+    "lat": -34.6129218,
+    "lon": -58.4352617
+  }
 }
